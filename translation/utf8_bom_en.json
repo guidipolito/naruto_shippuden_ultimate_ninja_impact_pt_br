@@ -1,0 +1,42 @@
+{
+  "1/471_3b7800.bin": [
+    {
+      "offset": 96,
+      "max_bytes": 75,
+      "en": "Connection error! Cannot connect to\r\nthe other player. Return to Main Menu.",
+      "pt_br": "Erro de conexao!\r\nFalha ao conectar ao outro jogador.\r\nVoltando ao Menu."
+    },
+    {
+      "offset": 176,
+      "max_bytes": 58,
+      "en": "Disconnected from network because you\r\nentered sleep mode.",
+      "pt_br": "Desconectado da rede pois voce\r\nentrou em modo de espera."
+    },
+    {
+      "offset": 240,
+      "max_bytes": 150,
+      "en": "Failed to load install data.\r\nUse of install data canceled.\r\nIf using UMD™ Version,\r\nreading will be done from the\r\nUMD™ instead of the game data.",
+      "pt_br": "Falha ao carregar dados de\r\ninstalacao. Uso cancelado.\r\nNa versao UMD™, a leitura\r\nsera feita direto do UMD™."
+    },
+    {
+      "offset": 400,
+      "max_bytes": 211,
+      "en": "Install data is corrupted.\r\nUse of install data canceled.\r\nIf using UMD™ Version,\r\nreading will be done from the\r\nUMD™ instead of the game data.\r\nData will be overwritten by\r\nperforming installation again.\r\n",
+      "pt_br": "Dados de instalacao corrompidos.\r\nUso cancelado.\r\nNa versao UMD™, a leitura sera\r\nfeita direto do UMD™.\r\nOs dados serao sobrescritos ao\r\nrealizar a instalacao novamente.\r\n"
+    }
+  ],
+  "1/488_469000.bin": [
+    {
+      "offset": 7520,
+      "max_bytes": 9,
+      "en": "[Host:%s]",
+      "pt_br": "[Anf:%s]"
+    },
+    {
+      "offset": 7536,
+      "max_bytes": 11,
+      "en": "[friend:%s]",
+      "pt_br": "[Amigo:%s]"
+    }
+  ]
+}

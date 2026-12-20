@@ -1,0 +1,22 @@
+# Game dumps and binary assets
+*.iso
+*.ISO
+*.cso
+*.CSO
+*.bin
+*.BIN
+*.md5
+*.elf
+*.ELF
+*.prx
+*.PRX
+*.pgd
+*.PGD
+*.lz
+
+# Build outputs and temporary files
+work/
+__pycache__/
+*.o
+*.pyc
+build/
