@@ -7,6 +7,13 @@ Projeto de tradução para **Português do Brasil (PT-BR)** da versão europeia 
 ## Créditos
 - **Tradução PT-BR:** Dipolito
 
+## Screenshots
+| | |
+|---|---|
+| ![Ultimate Road](screenshots/01_ultimate_road.jpg) | ![Cutscene](screenshots/02_cutscene.jpg) |
+| ![Tutorial Mapa-Múndi](screenshots/03_tutorial_mapa.jpg) | ![Resumo da Missão](screenshots/04_missao_resumo.jpg) |
+| ![Gameplay HUD](screenshots/05_gameplay_hud.jpg) | |
+
 ## Como aplicar o patch (`.xdelta`)
 Você precisa da sua própria cópia limpa da ISO europeia:
 - **Title ID:** `ULES-01537`
