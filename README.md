@@ -4,9 +4,6 @@ Projeto de tradução para **Português do Brasil (PT-BR)** da versão europeia 
 
 > **Aviso legal:** Este repositório **não contém** nenhuma ISO, arquivo de jogo ou ativo protegido por direitos autorais. Ele contém apenas ferramentas, arquivos de texto traduzidos e o patch binário `.xdelta`.
 
-## Créditos
-- **Tradução PT-BR:** Dipolito
-
 ## Screenshots
 | | |
 |---|---|
